@@ -1,0 +1,15 @@
+[requires]
+yaml-cpp/0.9.0
+uni-algo/1.2.0
+
+[options]
+yaml-cpp/*:shared=True
+
+uni-algo/*:header_only=False
+uni-algo/*:shared=False
+
+[layout]
+vs_layout
+
+[generators]
+MSBuildDeps

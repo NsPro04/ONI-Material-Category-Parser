@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+  </Configurations>
+  <Project Path="ONI-Material-Category-Parser/ONI-Material-Category-Parser.vcxproj" />
+  <Project Path="third_party/conan.vcxproj" />
+</Solution>
